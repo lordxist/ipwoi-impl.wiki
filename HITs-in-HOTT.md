@@ -1,4 +1,4 @@
-Not directly related to the internal parametricity implementation attempt — but some of the "Internal parametricity, without an interval" authors work on H.O.T.T and the paper's system is a "baby version" of H.O.T.T.
+Not directly related to the internal parametricity implementation attempt — but some of the "Internal parametricity, without an interval" authors work on H.O.T.T. and the paper's system is a "baby version" of H.O.T.T.
 So I'm putting this note here until I find a better place for it and/or complete it.
 
 
@@ -15,7 +15,11 @@ $\mathsf{base} : S^1$
 
 $\mathsf{loop} : \mathsf{Id}_{S^1}(\mathsf{base}, \mathsf{base})$
 
-$\mathsf{elim}_{S^1} : \prod_{(P : S^1 \to \mathcal{U})} \prod_{(b : P\ \mathsf{base})} \prod_{(\ell : \mathsf{Id}^{(\mathsf{loop})}_{(x : S^1). P x} (b, b))} \prod_{(x : S^1)} P x$
+$\mathsf{elim}_{S^1} : $
+
+$\prod_{(P : S^1 \to \mathcal{U})} \prod_{(b : P\ \mathsf{base})} \prod_{(\ell : \mathsf{Id}^{(\mathsf{loop})}_{(x : S^1). P x} (b, b))}$
+
+$\prod_{(x : S^1)} P x$
 
 Computation rules (induction principle):
 
