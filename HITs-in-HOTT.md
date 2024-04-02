@@ -41,4 +41,6 @@ _Proof._ Set $f :\equiv \mathsf{elim}_{S^1} (\lambda y. A)\ a\ p$. From this we 
 
 Note that this is a direct specialization of the induction principle, without any additional computation needed, other than in the HoTT book. Of course, the reason for this is the machinery present in the HOTT $\mathsf{Id}$ type setup, which directly accounts for dependent paths.
 
-## ...
+## Definitional computation rules
+
+Following the HoTT book, the computation rule for $\mathsf{loop}$ is not definitional, but internal to the system as an instance of $\mathsf{Id}$. But in HOTT, $\mathsf{ap}$ is a primitive, so it is necessary to give it definitional computation rules on all terms that we add, i.e. in our case the term $\mathsf{loop}$ for $S^1$.
