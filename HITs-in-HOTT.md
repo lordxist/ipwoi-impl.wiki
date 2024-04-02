@@ -9,6 +9,8 @@ References:
 
 As usual, we write telescopes and substitutions as simple lists, i.e. omitting nesting the initial $\epsilon$ and $()$, writing e.g. $(x : A, y : B)$, $(\alpha, \beta)$ instead of $((\epsilon, x : A), y : B)$, $(((), \alpha), \beta)$.
 
+## "Naïve" definition of $S^1$
+
 Constructors and eliminator for $S^1$:
 
 $\mathsf{base} : S^1$
