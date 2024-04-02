@@ -43,7 +43,7 @@ Note that this is a direct specialization of the induction principle, without an
 
 ## Definitional computation rules
 
-Following the HoTT book, the computation rule for the induction principle $\mathsf{loop}$ is not definitional, but internal to the system as an instance of $\mathsf{Id}$. But in HOTT, $\mathsf{ap}$ is a primitive, so it is necessary to give it definitional computation rules on all terms that we add, i.e. in our case the terms $\mathsf{elim}_{S^1}$, $\mathsf{base}$, and $\mathsf{loop}$. We try to do this in a way that fits the approach of HOTT for other type formers and the identities derived in the HoTT book. Once we have these "HOTT system"-computation rules specified, we can then look at what this means for our "$S^1$-specific" (induction principle) computation rules.
+Following the HoTT book, the computation rule for the induction principle $\mathsf{loop}$ is not definitional, but internal to the system as an instance of $\mathsf{Id}$. But in HOTT, $\mathsf{ap}$ is a primitive, so it is necessary to give it definitional computation rules on all terms that we add, i.e. in our case the terms $\mathsf{elim}_{S^1}$, $\mathsf{base}$, and $\mathsf{loop}$. We try to do this in a way that fits the approach of HOTT for other type formers and the identities derived in the HoTT book. Once we have these "HOTT system"-computation rules specified, we can then look at what this means for our $S^1$-specific (induction principle) computation rules.
 
 $\mathsf{ap}_{(x : S^1). \mathsf{elim}_{S^1} P b \ell x}((\mathsf{loop})) \equiv \ell$
 
