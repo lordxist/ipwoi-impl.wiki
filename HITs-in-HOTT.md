@@ -43,7 +43,7 @@ Note that this is a direct specialization of the induction principle, without an
 
 ## Definitional computation rules
 
-Following the HoTT book, the computation rule for $\mathsf{loop}$ is not definitional, but internal to the system as an instance of $\mathsf{Id}$. But in HOTT, $\mathsf{ap}$ is a primitive, so it is necessary to give it definitional computation rules on all terms that we add, i.e. in our case the term $\mathsf{elim}_{S^1}$.
+Following the HoTT book, the computation rule for $\mathsf{loop}$ is not definitional, but internal to the system as an instance of $\mathsf{Id}$. But in HOTT, $\mathsf{ap}$ is a primitive, so it is necessary to give it definitional computation rules on all terms that we add, i.e. in our case the term $\mathsf{elim}_{S^1}$ and $\mathsf{loop}$.
 
 $\mathsf{ap}_{(x : S^1). \mathsf{elim}_{S^1} P b \ell x}((\mathsf{loop})) \equiv \ell$
 
