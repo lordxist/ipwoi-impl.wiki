@@ -49,4 +49,4 @@ $\mathsf{ap}_{(x : S^1). \mathsf{elim}_{S^1} P b \ell x}((\mathsf{loop})) \equiv
 
 `$\mathsf{ap}_{(x : S^1). \mathsf{elim}_{S^1} P b \ell x}((\mathsf{loop})) \equiv \ell$`
 
-`$\mathsf{Id}^\rho_{\Delta. S^1}(s, t) \equiv ...$`
+$\mathsf{Id}^\rho_{\Delta. S^1}(s, t) \equiv ...$
