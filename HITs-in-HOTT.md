@@ -40,3 +40,5 @@ Now we redevelop the proof.
 _Proof._ Set $f :\equiv \mathsf{elim}_{S^1} (\lambda y. A)\ a\ p$. From this we immediately get the desired result by the computation rules. We only need to demonstrate that this typechecks, which is all straightforward; we only note that in particular $\mathsf{Id}^{(\mathsf{loop})}_{(x : S^1). (\lambda y. A) x} (a, a) \equiv \mathsf{Id}_A(a, a)$, by the fact that $(\lambda y. A)\ x \equiv A$, and $x$ does not appear in $A$. $\square$
 
 Note that this is a direct specialization of the induction principle, without any additional computation needed, other than in the HoTT book. Of course, the reason for this is the machinery present in the HOTT $\mathsf{Id}$ type setup, which directly accounts for dependent paths.
+
+## ...
